@@ -1,47 +1,106 @@
+/* Seletor universal (*)
+   Aplica estilos a TODOS os elementos da página */
 * {
+    /* Remove as margens padrão do navegador */
     margin: 0;
+
+    /* Remove os espaçamentos internos padrão */
     padding: 0;
+
+    /* Faz com que padding e border sejam incluídos no tamanho total do elemento */
     box-sizing: border-box;
+
+    /* Remove bordas padrão */
     border: none;
+
+    /* Remove contornos (muito comum em formulários) */
     outline: none;
+
+    /* Remove marcadores de listas */
     list-style: none;
+
+    /* Remove sublinhados dos links */
     text-decoration: none;
 }
 
+/* Barra de navegação */
 .navbar {
+
+    /* Ativa o Flexbox */
     display: flex;
+
+    /* Distribui os elementos com espaço entre eles */
     justify-content: space-between;
+
+    /* Alinha os elementos verticalmente ao centro */
     align-items: center;
+
+    /* Cor de fundo da navbar */
     background-color: #8DAA81;
+
+    /* Altura da barra */
     height: 6rem;
+
+    /* Espaçamento interno */
     padding: 15px;
+
+    /* Tamanho padrão dos textos */
     font-size: 2rem;
 }
 
+/* Estiliza todos os links (<a>) dentro da navbar */
 .navbar a {
+
+    /* Faz o link ocupar toda a altura da navbar */
     height: 100%;
+
+    /* Permite usar Flexbox dentro do link */
     display: flex;
+
+    /* Centraliza a imagem verticalmente */
     align-items: center;
 }
 
+/* Estiliza as imagens da navbar */
 .navbar img {
+
+    /* Altura relativa à navbar */
     height: 90%;
+
+    /* Mantém a proporção da imagem */
     width: auto;
+
+    /* Deixa as bordas arredondadas */
     border-radius: 100px;
 }
 
+/* Container dos links centrais */
 .links {
+
+    /* Ativa o Flexbox */
     display: flex;
+
+    /* Espaço entre os links */
     gap: 50px;
 }
 
+/* Estilo dos links */
 .links a {
+
+    /* Cor do texto */
     color: white;
+
+    /* Tamanho da fonte */
     font-size: 2rem;
 }
 
+/* Efeito ao passar o mouse */
 .links a:hover,
 .navbar a:hover img {
+
+    /* Deixa o elemento levemente transparente */
     opacity: 0.8;
+
+    /* Muda o cursor para "mãozinha" */
     cursor: pointer;
 }

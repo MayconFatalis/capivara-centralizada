@@ -1,16 +1,78 @@
 <!doctype html>
 <html lang="en">
   <head>
+    <!-- Configura a codificação de caracteres -->
     <meta charset="UTF-8" />
+
+    <!-- Faz a página se adaptar ao tamanho da tela do dispositivo -->
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- Título exibido na aba do navegador -->
     <title>Jardim Secreto</title>
+
+    <!-- Importa o arquivo CSS externo -->
     <link rel="stylesheet" href="style.css" />
   </head>
+
   <body>
+
+    <!-- Botão simples -->
+    <button>Salvar</button>
+
+    <!-- Imagem -->
+    <!-- src = endereço da imagem -->
+    <!-- alt = texto alternativo caso a imagem não carregue -->
     <img
       src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRu61T0kKRy4g7z01Efy1Hicxf8oEp2AVs1rg&s"
       alt="Capivara em uma lagoa"
     />
+
+    <!-- Exemplo para demonstrar a propriedade order -->
+    <h2>Ordem no HTML:</h2>
+    <p>A → B → C</p>
+
+    <h2>Ordem visual com Flexbox:</h2>
+
+    <!-- Container Flex -->
+    <!-- Os elementos filhos serão organizados pelo Flexbox -->
+    <div class="container">
+
+      <!--
+        Cada elemento possui duas classes:
+        - item: estilos gerais compartilhados
+        - a, b ou c: estilos específicos de cada item
+
+        No CSS podemos usar:
+        .item { ... }
+        .a { order: 2; }
+        .b { order: 3; }
+        .c { order: 1; }
+
+        O Flexbox exibirá primeiro o menor valor de order.
+      -->
+
+      <div class="item a">A</div>
+      <div class="item b">B</div>
+      <div class="item c">C</div>
+
+    </div>
+
+    <!--
+      Ordem no HTML:
+      A → B → C
+
+      Exemplo de CSS:
+
+      .a { order: 2; }
+      .b { order: 3; }
+      .c { order: 1; }
+
+      Ordem visual na tela:
+      C → A → B
+
+      O HTML não muda.
+      Apenas a exibição visual é alterada pelo Flexbox.
+    -->
 
   </body>
 </html>
