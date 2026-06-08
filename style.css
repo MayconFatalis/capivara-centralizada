@@ -1,120 +1,14 @@
-/* Estilização do corpo da página */
-body {
-    /* Ativa o Flexbox */
+body{
     display: flex;
-
-    /* Centraliza os elementos horizontalmente */
     justify-content: center;
-
-    /* Centraliza os elementos verticalmente */
     align-items: center;
-
-    /* Cor de fundo da página */
     background-color: aqua;
-
-    /* Altura do body */
     height: 700px;
-
-    /* Borda para visualizar o tamanho do body */
     border: 2px solid black;
-
-    /* Espaçamento entre os elementos filhos */
-    gap: 10px;
 }
 
-/* Estilo padrão dos botões */
-button {
-    background-color: aquamarine;
-}
-
-/* Estilo aplicado quando o mouse passa sobre o botão */
-button:hover {
-    background-color: blue;
-}
-
-/* Estilo padrão das imagens */
 img {
-    /* Largura fixa */
     width: 500px;
-
-    /* Mantém a proporção da imagem */
     height: auto;
-
-    /* Borda da imagem */
     border: 2px solid black;
 }
-
-/* Estilo aplicado quando o mouse passa sobre a imagem */
-img:hover {
-    /* Diminui a largura da imagem */
-    width: 300px;
-
-    /* Mantém a proporção */
-    height: auto;
-
-    border: 2px solid black;
-}
-
-/* Altera a cor do título ao passar o mouse */
-h2:hover {
-    color: red;
-}
-
-/* Container Flexbox */
-.container {
-    /* Ativa o Flexbox */
-    display: flex;
-
-    /* Espaçamento entre os itens */
-    gap: 10px;
-}
-
-/* Estilos compartilhados pelos itens */
-.item {
-    width: 80px;
-    height: 80px;
-
-    background: steelblue;
-    color: white;
-
-    /* Flexbox para centralizar o conteúdo */
-    display: flex;
-    align-items: center;
-    justify-content: center;
-
-    font-size: 20px;
-}
-
-/*
-    Ordem visual dos elementos
-
-    HTML:
-    A → B → C
-
-    Menor valor de order aparece primeiro
-*/
-
-/* A ficará na segunda posição */
-.a {
-    order: 2;
-}
-
-/* B ficará na terceira posição */
-.b {
-    order: 3;
-}
-
-/* C ficará na primeira posição */
-.c {
-    order: 1;
-}
-
-/*
-    Resultado visual:
-
-    C → A → B
-
-    Importante:
-    O HTML continua sendo A → B → C.
-    Apenas a exibição visual é alterada.
-*/
